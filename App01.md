@@ -62,7 +62,7 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
-![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20175852.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -94,4 +94,4 @@ For the advanced features there should be 6 unit tests and the screen shot below
 2. Improvement - Able to convert from meters to feet
 3. Improvement - Able to convert from feet to meters
 4. Limitation - Limited to knowledge of C# to make the program more complex
-5. Extension - Add grahpics
+5. Extension - Add graphics
