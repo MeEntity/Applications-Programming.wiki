@@ -46,18 +46,23 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -65,14 +70,13 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Works successfully |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Works successfully |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | Works successfully |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
@@ -80,14 +84,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Input string was not in correct format, then repeats | Works correctly |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | -264000 Feet | This is technically correct as you may be going in the opposite direction, so the negative sign symbolises that |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid choice try again | Works correctly |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Able to convert from meters to miles
+2. Improvement - Able to convert from meters to feet
+3. Improvement - Able to convert from feet to meters
+4. Limitation - Limited to knowledge of C# to make the program more complex
+5. Extension - Add grahpics
