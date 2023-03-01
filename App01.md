@@ -53,7 +53,7 @@ Entering an invalid distance.
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 
-![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20172251.png)
+![Screen Shot](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20173946.png)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
