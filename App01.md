@@ -39,9 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
-### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20181459.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
@@ -77,9 +75,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Works successfully |
 | 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Works successfully |
 | 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 | Works successfully |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
