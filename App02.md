@@ -73,8 +73,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17.00 | 17.231 |  |
+| 02 | Underweight max | height = 1.625, weight = 48.6 | BMI = 18.4 |  |  |
+| 03 | Normal min | height = 1.625, weight = 48.8 | BMI = 18.5 |  |  |
+| 04 | Normal max | height = 1.625, weight = 65.7 | BMI = 24.9 |  |  |
+| 05 | Overweight min | height = 1.625, weight = 66 | BMI = 25.0 |  |  |
+| 06 | Overweight max | height = 1.625, weight = 78.9 | BMI = 29.9 |  |  |
+| 07 | Obese class 1 min | height = 1.625, weight = 79.2 | BMI = 30.0 |  |  |
+| 08 | Obese class 1 max | height = 1.625, weight = 92.2 | BMI = 34.9 |  |  |
+| 09 | Obese class 2 min | height = 1.625, weight = 92.4 | BMI = 35.0 |  |  |
+| 10 | Obese class 2 max | height = 1.625, weight = 105.4 | BMI = 39.9 |  |  |
+| 11 | Obese class 3 min | height = 1.625, weight = 105.6 | BMI = 40.0 |  |  |
+| 12 | Obese class 3 max | height = 1.625, weight = 118.8 | BMI = 45.0 |  |  |
+
+| 13 | Underweight min | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 14 | Underweight max | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 15 | Normal min | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 16 | Normal max | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 17 | Overweight min | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 18 | Overweight max | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 19 | Obese class 1 min | feet = , inches = , stone = , pounds = , weight =  | BMI =  |  |  |
+| 20 | Obese class 1 max | feet = , inches = , stone = , pounds = , weight =  |  |  |
+| 21 | Obese class 2 min | feet = , inches = , stone = , pounds = , weight =  |  |  |
+| 22 | Obese class 2 max | feet = , inches = , stone = , pounds = , weight =  |  |  |
+| 23 | Obese class 3 min | feet = , inches = , stone = , pounds = , weight =  |  |  |
+| 24 | Obese class 3 max | feet = , inches = , stone = , pounds = , weight =  |  |  |
+
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
