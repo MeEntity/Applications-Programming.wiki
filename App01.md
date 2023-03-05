@@ -38,7 +38,6 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20181459.png)
 
 ## Required Screen Shots
