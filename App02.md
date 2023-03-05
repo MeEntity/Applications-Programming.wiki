@@ -44,28 +44,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Design
 ### UML Activity Diagram
-![Activity Diagram](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-01%20181459.png)
+![Activity Diagram](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-05%20123100.png)
 
 ## Testing
 ### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
+4. Displaying a message to BAME groups      
 
-*Please replace this example console screen shot*    
-
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
-### BMI Chart Used
+![BMI Calculator](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Screenshot%202023-03-05%20123333.png)    
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
@@ -97,15 +85,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 23 | Obese class 3 min | feet = 5, inches = 4, stone = 16, pounds = 8.81 | BMI = 40.0 | 40.0 | Works correctly |
 | 24 | Obese class 3 max | feet = 5, inches = 4, stone = 18, pounds = 9.91 | BMI = 45.0 | 45.0 | Works correctly |
 
-
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Allow the user to enter data on the same line as prompted by the program
+2. Extension - Create a web application for the program
+3. Limitation - Limited to my knowledge of C#
+4. Extension - Add BAME groups
+5. Improvement - Add more precise measurements for BMI (going to higher decimal points)
