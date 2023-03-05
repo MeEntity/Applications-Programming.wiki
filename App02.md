@@ -85,19 +85,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Obese class 2 max | height = 1.625, weight = 105.4 | BMI = 39.9 | 39.9 | Works correctly |
 | 11 | Obese class 3 min | height = 1.625, weight = 105.6 | BMI = 40.0 | 40.0 | Works correctly |
 | 12 | Obese class 3 max | height = 1.625, weight = 118.8 | BMI = 45.0 | 45.0 | Works correctly |
-
-| 13 | Underweight min | feet = 5, inches = 4, stone = 7, pounds = 2.31 | BMI =  |  |  |
-| 14 | Underweight max | feet = 5, inches = 4, stone = 7, pounds = 9.14 | BMI =  |  |  |
-| 15 | Normal min | feet = 5, inches = 4, stone = 7, pounds = 9.59 | BMI =  |  |  |
-| 16 | Normal max | feet = 5, inches = 4, stone = 10, pounds = 4.84 | BMI =  |  |  |
-| 17 | Overweight min | feet = 5, inches = 4, stone = 10, pounds = 5.51 | BMI =  |  |  |
-| 18 | Overweight max | feet = 5, inches = 4, stone = 12, pounds = 5.94 | BMI =  |  |  |
-| 19 | Obese class 1 min | feet = 5, inches = 4, stone = 12, pounds = 6.61 | BMI = |  |  |
-| 20 | Obese class 1 max | feet = 5, inches = 4, stone = 14, pounds = 7.27 | BMI = |  |  |
-| 21 | Obese class 2 min | feet = 5, inches = 4, stone = 14, pounds = 7.71 | BMI = |  |  |
-| 22 | Obese class 2 max | feet = 5, inches = 4, stone = 16, pounds = 8.37 | BMI = |  |  |
-| 23 | Obese class 3 min | feet = 5, inches = 4, stone = 16, pounds = 8.81 | BMI = |  |  |
-| 24 | Obese class 3 max | feet = 5, inches = 4, stone = 18, pounds = 9.91 | BMI = |  |  |
+| 13 | Underweight min | feet = 5, inches = 4, stone = 7, pounds = 2.31 | BMI = 17.0 | 17.2 | Rounded up |
+| 14 | Underweight max | feet = 5, inches = 4, stone = 7, pounds = 9.14 | BMI = 18.5 | 18.4 | Rounded down |
+| 15 | Normal min | feet = 5, inches = 4, stone = 7, pounds = 9.59 | BMI = 18.5 | 18.5 | Works correctly |
+| 16 | Normal max | feet = 5, inches = 4, stone = 10, pounds = 4.84 | BMI = 24.9 | 24.9 | Works correctly |
+| 17 | Overweight min | feet = 5, inches = 4, stone = 10, pounds = 5.51 | BMI = 25.0 | 25 | Works correctly |
+| 18 | Overweight max | feet = 5, inches = 4, stone = 12, pounds = 5.94 | BMI = 29.9 | 29.9 | Works correctly |
+| 19 | Obese class 1 min | feet = 5, inches = 4, stone = 12, pounds = 6.61 | BMI = 30.0 | 30.0 | Works correctly |
+| 20 | Obese class 1 max | feet = 5, inches = 4, stone = 14, pounds = 7.27 | BMI = 34.9 | 34.9 | Works correctly |
+| 21 | Obese class 2 min | feet = 5, inches = 4, stone = 14, pounds = 7.71 | BMI = 35.0 | 35.0 | Works correctly |
+| 22 | Obese class 2 max | feet = 5, inches = 4, stone = 16, pounds = 8.37 | BMI = 39.9 | 39.9 | Works correctly |
+| 23 | Obese class 3 min | feet = 5, inches = 4, stone = 16, pounds = 8.81 | BMI = 40.0 | 40.0 | Works correctly |
+| 24 | Obese class 3 max | feet = 5, inches = 4, stone = 18, pounds = 9.91 | BMI = 45.0 | 45.0 | Works correctly |
 
 
 
