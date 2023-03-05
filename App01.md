@@ -83,7 +83,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid choice try again | Works correctly |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - Able to convert from meters to miles
 2. Improvement - Able to convert from meters to feet
 3. Improvement - Able to convert from feet to meters
