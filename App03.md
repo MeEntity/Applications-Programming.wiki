@@ -25,16 +25,20 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-![UML](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20uml.png)
+![UML](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/app03%20uml.png)
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![App03-1](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%201.png)
+
 ![App03-2](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%202.png)
+
 ![App03-3](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%203.png)
+
 ![App03-4](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%204.png)
+
 ![App03-5](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%205.png)
 
 ### Results of Unit Testing
