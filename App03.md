@@ -45,8 +45,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Unit test](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App03%20UnitTest.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement - Seperate code into more functions
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Separate code into more functions
+2. Limitation - My knowledge of C#
+3. Extension - Add web testing
+4. Limitation - My knowledge of dictionaries 
+5. Extension - Add graphics
