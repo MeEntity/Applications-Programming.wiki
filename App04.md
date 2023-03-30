@@ -38,13 +38,43 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing
-*Just add a screen shot of the 9 features listed*
+
+![App04-1](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P1.png)
+
+![App04-2](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P2.png)
+
+![App04-3](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P3.png)
+
+![App04-4](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P4.png)
+
+![App04-5](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P5.png)
+
+![App04-6](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P6.png)
+
+![App04-7](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P7.png)
+
+![App04-8](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P8.png)
+
+![App04-9](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P9.png)
+
+## Testing for id invalid
+
+![App04-T1](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T1.png)
+
+![App04-T2](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T2.png)
+
+![App04-T3](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T3.png)
+
+![App04-T4](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T4.png)
+
+![App04-T5](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T5.png)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation - My knowledge of C#
+2. Extension - Save posts in a database
+3. Improvement - Add graphics
+4. Extension - Make a web app
+5. Extension - Make a mobile phone app
