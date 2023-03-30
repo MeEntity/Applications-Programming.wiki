@@ -70,7 +70,18 @@ The user can:-
 ![App04-T5](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04T5.png)
 
 ### Black Box Testing
-*NONE*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Adding message post | name = "name", message = "message" | Add new post and display it | Added new post and displayed it | Works correctly |
+| 02 | Adding photo post | name = "name", filename = "filename", caption = "caption" | Add new post and display it | Added new post and displayed it | Works correctly |
+| 03 | Remove a post | id = 1 | Remove post with id = 1 | Removed post with id = 1 | Works correctly |
+| 04 | Display all posts | --- | Display all posts | Displayed all posts | Works correctly |
+| 05 | Adding a comment | id = 1, comment = "comment" | Add new comment to post with id = 1 | Added new comment | Works correctly |
+| 06 | Like a post | id = 1 | Like post with id = 1 | Added 1 like to post with id = 1 | Works correctly |
+| 07 | Unlike a post | id = 1 | Unlike post with id = 1 | Removed 1 like to post with id = 1 | Works correctly |
+| 08 | Display by author | name = "name" | Display all posts with the author "name" | Displayed all posts with the author "name" | Works correctly |
+| 09 | Quit | --- | Exit out of App04 | Exited out of App04 | Works correctly |
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Limitation - My knowledge of C#
