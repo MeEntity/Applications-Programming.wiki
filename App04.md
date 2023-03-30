@@ -32,11 +32,10 @@ The user can:-
 9. Web Version or Web Front End
 10. Save posts in a database
 ## Design
-### UML: Use Case Diagram 
-*to be inserted by the student*
+
 ### UML: Class Diagram
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+
+![Class Diagram](https://github.com/MeEntity/Applications-Programming/blob/master/Images/Diagram%20App04.png)
 ## Testing
 
 ![App04-1](https://github.com/MeEntity/Applications-Programming/blob/master/Images/App04P1.png)
