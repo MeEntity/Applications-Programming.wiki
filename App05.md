@@ -33,3 +33,24 @@
 ## Outstanding Features
 11. The game contains sound effects and music
 12. The game demonstrates outstanding game play
+
+
+# Game Analysis & Design
+## Game Use Case Diagram
+### This must include all the proposed features, your tutor must mark it in week 11 before coding starts
+
+Use Case Descriptions
+This must be created before coding starts and you tutor should mark it before you start coding in week 11
+
+## Game Class Diagram
+Game Class and Controllers: This must be reverse engineered after coding is completed
+
+
+
+## Game Class Diagram
+Sprites Inheritance: This must be reverse engineered after coding is completed
+
+# Game Testing
+## Example Finished Game
+
+## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
