@@ -67,10 +67,20 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 
 ### The game uses collision detection to detect when the helicopter collides with the walls.
 
-## End of the game.
+## Losing of the game.
 ### When the player collides with a wall, the game will end, and the player will be prompted to restart.
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/a64a2057-ffa7-462a-a15b-0bdf316038d7)
+
+## Evaluation
+The student should add five limitations or useful extensions that could be added to the application
+
+Improvement, Extension or limitation
+Improvement, Extension or limitation
+Improvement, Extension or limitation
+Improvement, Extension or limitation
+Improvement, Extension or limitation
+
 
 
 
