@@ -66,5 +66,6 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 ## End of the game.
 ### When the player collides with a wall, the game will end, and the player will be prompted to restart.
 
+## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/a9cd311e-e731-4e53-b3b6-45ef2f83064f)
 
-![Python 3 10 17_05_2023 16_40_15](https://github.com/MeEntity/Applications-Programming/assets/114832186/d8261f54-00f8-4764-9c1c-22c8522bb0f9)
+
