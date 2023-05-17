@@ -24,12 +24,12 @@
 5. There should be graphical setting or background for the game.
 
 ## Advanced Features
-### 6. The game contains fixed objects such as walls, trees, rocks.
-### 7. The game should contain collision detection between the player object and other objects
-### 8. Some of the moving characters are animated.
-### 9. The game contains projectiles
-### 10. The game can spawn enemies
+6. The game contains fixed objects such as walls, trees, rocks.
+7. The game should contain collision detection between the player object and other objects
+8. Some of the moving characters are animated.
+9. The game contains projectiles
+10. The game can spawn enemies
 
 ## Outstanding Features
-### 11. The game contains sound effects and music
-### 12. The game demonstrates outstanding game play
+11. The game contains sound effects and music
+12. The game demonstrates outstanding game play
