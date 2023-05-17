@@ -12,8 +12,10 @@
 ## [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
 ## [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
 
+## Game description:
+### This game is a third person flying game, and the goal is to avoid hitting the walls when flying the helicopter. 
 
-## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)
+## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)# 
 
 
 ## Basic Features
