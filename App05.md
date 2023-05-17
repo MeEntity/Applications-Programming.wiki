@@ -58,6 +58,13 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)
 
-## After the countdown, the game will start, and the player can fly the helicopter in a way to avoid impact with the walls. 
+## Middle of the game.
+### After the countdown, the game starts, the player can fly the helicopter in a way to avoid impact with the walls. 
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
+
+## End of the game.
+### When the player collides with a wall, the game will end, and the player will be prompted to restart.
+
+
+![Python 3 10 17_05_2023 16_40_15](https://github.com/MeEntity/Applications-Programming/assets/114832186/d8261f54-00f8-4764-9c1c-22c8522bb0f9)
