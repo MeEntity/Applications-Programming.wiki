@@ -17,11 +17,11 @@
 
 
 ## Basic Features
-### 1. The player can move a character around the screen to accomplish some objective.
-### 2. Other moving objects/characters will try to stop the player accomplishing their objective.
-### 3. As the player proceeds their score can be increased by certain acts.
-### 4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-### 5. There should be graphical setting or background for the game.
+1. The player can move a character around the screen to accomplish some objective.
+2. Other moving objects/characters will try to stop the player accomplishing their objective.
+3. As the player proceeds their score can be increased by certain acts.
+4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+5. There should be graphical setting or background for the game.
 
 ## Advanced Features
 ### 6. The game contains fixed objects such as walls, trees, rocks.
