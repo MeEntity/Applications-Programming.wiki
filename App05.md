@@ -14,3 +14,22 @@
 
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)
+
+
+## Basic Features
+### 1. The player can move a character around the screen to accomplish some objective.
+### 2. Other moving objects/characters will try to stop the player accomplishing their objective.
+### 3. As the player proceeds their score can be increased by certain acts.
+### 4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+### 5. There should be graphical setting or background for the game.
+
+## Advanced Features
+### 6. The game contains fixed objects such as walls, trees, rocks.
+### 7. The game should contain collision detection between the player object and other objects
+### 8. Some of the moving characters are animated.
+### 9. The game contains projectiles
+### 10. The game can spawn enemies
+
+## Outstanding Features
+### 11. The game contains sound effects and music
+### 12. The game demonstrates outstanding game play
