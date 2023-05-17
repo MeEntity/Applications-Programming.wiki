@@ -53,7 +53,6 @@ Game Class and Controllers: This must be reverse engineered after coding is comp
 Sprites Inheritance: This must be reverse engineered after coding is completed
 
 # Game Testing
-## Example Finished Game
 
 ## Start of the game.
 ### There is a 3 second countdown before the game starts:
