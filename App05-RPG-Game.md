@@ -61,6 +61,7 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/b7dbd45d-803e-4c17-95fb-ef650805c5f4)
 
 ## Middle of the game.
+## The game uses collision detection to detect when the helicopter collides with the walls.
 ### After the countdown, the game starts, the player can fly the helicopter in a way to avoid impact with the walls. 
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
