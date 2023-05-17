@@ -53,4 +53,11 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 # Game Testing
 ## Example Finished Game
 
+## Start of the game:
+### There is a 3 second countdown before the game starts:
+
+## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)
+
+## After the countdown, the game will start, and the player can fly the helicopter in a way to avoid impact with the walls. 
+
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
