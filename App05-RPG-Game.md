@@ -1,5 +1,5 @@
 ``## App05
-## This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.
+This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.
 
 ### The app can be developed using C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox. This video [The Best Games Made with MonoGame](https://www.youtube.com/watch?v=0S8pixXWqD0&ab_channel=AskGamedev) is a good introduction to the history of MonoGame.
 
@@ -18,7 +18,7 @@
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/77521ef3-3034-4e6f-8d29-40ee88a144f8)# 
 
 
-## Basic Features
+### Basic Features:
 1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
 3. As the player proceeds their score can be increased by certain acts.
@@ -55,22 +55,21 @@ Sprites Inheritance: This must be reverse engineered after coding is completed
 # Game Testing
 
 ## Start of the game.
-### There is a 3 second countdown before the game starts:
+There is a 3 second countdown before the game starts:
 
 ## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/b7dbd45d-803e-4c17-95fb-ef650805c5f4)
 
 ## Middle of the game.
 
-### After the countdown, the game starts, the player can fly the helicopter in a way to avoid impact with the walls. 
+After the countdown, the game starts, the player can fly the helicopter in a way to avoid impact with the walls. 
+![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
 
-## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/5e0c0e14-3d80-4693-b453-91f20085f92c)
-
-### The game uses collision detection to detect when the helicopter collides with the walls.
+The game uses collision detection to detect when the helicopter collides with the walls.
 
 ## Losing of the game.
-### When the player collides with a wall, the game will end, and the player will be prompted to restart.
+When the player collides with a wall, the game will end, and the player will be prompted to restart.
 
-## ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/a64a2057-ffa7-462a-a15b-0bdf316038d7)
+![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/a64a2057-ffa7-462a-a15b-0bdf316038d7)
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
