@@ -71,14 +71,19 @@ When the player collides with a wall, the game will end, and the player will be 
 
 ![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/a64a2057-ffa7-462a-a15b-0bdf316038d7)
 
-## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
+## Features:
+![image](https://github.com/MeEntity/Applications-Programming/assets/114832186/9c436eec-e5e9-4e8d-89df-4f311fdd30d4)
 
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
+The progress that the player makes while playing the game will be kept and stored in the user's computer. This means the high scores will be different for each player.
+
+## Evaluation
+*The student should add five limitations or useful extensions that could be added to the application*
+
+1. Improvement - Could make a mobile version of the app.
+2. Extension - Could add more opposing characters which will prevent the player from achieving the goal
+3. Improvement - Could add more helicopter animations
+4. Improvement - Added countdown and game over screens
+5. Extension - Could have added more projectiles 
 
 
 
